@@ -1,0 +1,21 @@
+[project]
+name = "marketing-mcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "LOKESH-sys365", email = "sidtyagim@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "httpx>=0.29.0",
+    "mcp[cli]>=2.4.1",
+]
+
+[project.scripts]
+marketing-mcp = "marketing_mcp:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
